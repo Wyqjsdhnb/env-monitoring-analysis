@@ -72,7 +72,18 @@ python -m unittest discover -s tests -v
 
 ## 输出结果
 
-（待补充）
+运行完整流程后生成以下结果：
+
+| 图表 | 文件 | 说明 |
+|---|---|---|
+| 图 1 | `output/figures/fig1_monthly_aqi.png` | 各站点月均 AQI 变化趋势 |
+| 图 2 | `output/figures/fig2_pollutant_bars.png` | 主要污染物年均浓度对比 |
+| 图 3 | `output/figures/fig3_pm25_trend.png` | PM2.5 7 日滑动平均 |
+| 图 4 | `output/figures/fig4_correlation_heatmap.png` | 污染物相关性热力图 |
+| 图 5 | `output/figures/fig5_aqi_level_distribution.png` | AQI 等级分布 |
+| 图 6 | `output/figures/fig6_seasonal_boxplot.png` | 分季节 AQI 箱线图 |
+
+统计表位于 `output/tables/`，汇总数据位于 `output/summary.json`，清洗后的数据位于 `data/processed/air_quality_cleaned.csv`。
 
 ## Git 协作
 
