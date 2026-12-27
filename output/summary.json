@@ -1,0 +1,55 @@
+{
+  "version": "1.0.0",
+  "cleaning": {
+    "raw_rows": 1103,
+    "bad_dates_removed": 0,
+    "missing_before": 142,
+    "exact_duplicates_removed": 5,
+    "duplicate_station_date_merged": 0,
+    "physical_outliers_set_nan": 9,
+    "iqr_outliers_set_nan": 28,
+    "missing_after_outlier_removal": 178,
+    "missing_after_fill": 0,
+    "clean_rows": 1098,
+    "stations": [
+      "城区站",
+      "工业区站",
+      "郊区站"
+    ],
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31"
+  },
+  "overall": {
+    "records": 1098,
+    "stations": [
+      "城区站",
+      "工业区站",
+      "郊区站"
+    ],
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31",
+    "mean_aqi": 82.4,
+    "max_aqi": 245,
+    "good_days": 918,
+    "good_rate": 83.6,
+    "exceed_days": 180,
+    "mean_aqi_by_station": {
+      "城区站": 81.3,
+      "郊区站": 73.1,
+      "工业区站": 92.6
+    }
+  },
+  "mean_aqi_by_station": {
+    "城区站": 81.3,
+    "郊区站": 73.1,
+    "工业区站": 92.6
+  },
+  "figures": {
+    "monthly_aqi": "output/figures/fig1_monthly_aqi.png",
+    "pollutant_bars": "output/figures/fig2_pollutant_bars.png",
+    "pm25_trend": "output/figures/fig3_pm25_trend.png",
+    "correlation": "output/figures/fig4_correlation_heatmap.png",
+    "level_distribution": "output/figures/fig5_aqi_level_distribution.png",
+    "seasonal": "output/figures/fig6_seasonal_boxplot.png"
+  }
+}
