@@ -85,9 +85,28 @@ python -m unittest discover -s tests -v
 
 统计表位于 `output/tables/`，汇总数据位于 `output/summary.json`，清洗后的数据位于 `data/processed/air_quality_cleaned.csv`。
 
+其他输出：
+
+- 项目报告：`docs/实验四_项目报告.md`
+- 团队协作记录：`docs/团队协作记录.md`
+- 图表目录：`output/figures/`
+
 ## Git 协作
 
-（待补充）
+本项目采用“角色分工 + 功能分支 + Pull Request”的协作方式开发，完整记录了分支创建、提交、评审、合并和冲突解决过程。详见：
+
+- [团队协作记录](docs/团队协作记录.md)
+- [开发规范](docs/开发规范.md)
+
+角色分工：
+
+| 角色 | 负责模块 |
+|---|---|
+| 项目负责人（吴雨擎） | 需求分析、代码集成、最终合并 |
+| 数据工程组 | 数据生成、数据清洗 |
+| 分析建模组 | AQI 计算、统计分析、单元测试 |
+| 可视化组 | 可视化、一键流程 |
+| 文档组 | README、协作记录与项目报告 |
 
 ## 作者
 
