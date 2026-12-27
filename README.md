@@ -35,6 +35,7 @@ env-monitoring-analysis/
 ├── output/
 │   ├── figures/                  # 图表
 │   └── tables/                   # 统计表
+├── docs/                         # 报告、协作记录与报告插图
 ├── run.py                        # 入口
 ├── requirements.txt
 └── README.md
@@ -87,9 +88,10 @@ python -m unittest discover -s tests -v
 
 其他输出：
 
-- 项目报告：`docs/实验四_项目报告.md`
+- 项目报告：`docs/实验四_项目报告.md`（另附 `docs/实验四_项目报告.docx`、`docs/实验四_项目报告.pdf`）
 - 团队协作记录：`docs/团队协作记录.md`
 - 图表目录：`output/figures/`
+- 报告插图：`docs/figures/`
 
 ## Git 协作
 
